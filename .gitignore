@@ -1,0 +1,38 @@
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos descargados y procesados
+data/
+*.npy
+*.npz
+
+# Modelos entrenados
+models/
+*.keras
+*.pt
+*.pth
+*.h5
+
+# Resultados generados
+resultados/
+
+# Configuración local
+.env
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# VS Code (configuración personal)
+.vscode/
