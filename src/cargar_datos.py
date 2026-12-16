@@ -49,14 +49,13 @@ def visualizar_imagenes(x_train, y_train):
 
 
 if __name__ == "__main__":
+
+    from rasgos_sobel import guardar_caracteristicas
+
     x_train, y_train, x_test, y_test = cargar_cifar100()
 
-    visualizar_imagenes(x_train, y_train)
-
-    from rasgos_sobel import extraer_sobel
-
-    sobel = extraer_sobel(x_train[:10])
-
-    print("Forma de las características Sobel:", sobel.shape)
-    print("Valor mínimo:", sobel.min())
-    print("Valor máximo:", sobel.max())
+    guardar_caracteristicas(
+        x_train,
+        x_test,
+        batch_size=500
+    )
